@@ -1,5 +1,17 @@
 # Mahamood--Pasha-I
-MahamoodPasha Ai-Tooles
+
+MahmoodPasha AI Tools
+
+## AI Command Center PWA
+
+Run the app with a local web server:
+
+```sh
+python3 -m http.server 4173
+```
+
+Open `http://localhost:4173`. Supported browsers will offer an install option
+for the standalone app.
 
 ## Personal AI Assistant (TypeScript)
 

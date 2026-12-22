@@ -1,0 +1,18 @@
+{
+  "name": "Mahmood Pasha AI Command Center",
+  "short_name": "MP AI",
+  "description": "Personal AI command center",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07151d",
+  "theme_color": "#07151d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
