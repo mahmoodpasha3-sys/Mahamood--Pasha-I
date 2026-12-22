@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#07151d">
+  <meta name="description" content="Mahmood Pasha personal AI command center">
+  <title>Mahmood Pasha AI Command Center</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="brand-header">
+      <div class="brand-lockup">
+        <div class="monogram">MP</div>
+        <div class="brand-copy">
+          <h1>MAHMOOD<br>PASHA</h1>
+          <p>AI COMMAND<br>CENTER</p>
+        </div>
+      </div>
+      <div class="system-status"><span></span>SYSTEM READY</div>
+    </header>
+
+    <section class="command-hero" id="command-center">
+      <div class="hero-inner">
+        <p class="eyebrow">PERSONAL AI · COMMAND INTERFACE</p>
+        <h2>COMMAND CENTER</h2>
+        <p class="hero-description">Your personal AI workspace. Ask questions, write code, use voice input and manage your tools.</p>
+        <div class="stats">
+          <div class="stat"><strong>READY</strong><span>SYSTEM</span><span>STATUS</span></div>
+          <div class="stat"><strong id="engine-status">GEMINI<br>API</strong><span>AI ENGINE</span></div>
+          <div class="stat"><strong id="chat-count">0</strong><span>CHAT</span><span>MESSAGES</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="navigation">
+      <h3><span>◆</span> NAVIGATION MENU</h3>
+      <div class="menu-grid">
+        <button class="menu-card active" data-view="chat">
+          <span class="card-icon bubble-icon"></span>
+          <strong>AI Chatbot</strong>
+          <small>Talk with your AI</small>
+        </button>
+        <button class="menu-card" data-view="command">
+          <span class="card-icon command-icon">⌘</span>
+          <strong>Command Center</strong>
+          <small>System overview</small>
+        </button>
+        <button class="menu-card" data-view="developer">
+          <span class="card-icon link-icon">⌁</span>
+          <strong>Developer Tools</strong>
+          <small>JSON formatter</small>
+        </button>
+        <button class="menu-card" data-view="code">
+          <span class="card-icon code-icon">&lt;/&gt;</span>
+          <strong>Code Lab</strong>
+          <small>Code workspace</small>
+        </button>
+        <button class="menu-card" data-view="security">
+          <span class="card-icon hex-icon"></span>
+          <strong>Security Center</strong>
+          <small>Privacy guidance</small>
+        </button>
+        <button class="menu-card" data-view="settings">
+          <span class="card-icon gear-icon">⊙</span>
+          <strong>Settings</strong>
+          <small>API and language</small>
+        </button>
+        <button class="menu-card" data-view="about">
+          <span class="card-icon info-icon">i</span>
+          <strong>About</strong>
+          <small>App information</small>
+        </button>
+        <button class="menu-card" data-view="assistant">
+          <span class="card-icon sparkle-icon">✦</span>
+          <strong>AI Assistant</strong>
+          <small>Quick help</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="chat-panel" id="chat-panel">
+      <h3><span></span> AI CHAT INTERFACE</h3>
+      <div class="chat-window">
+        <div class="chat-brand">MAHMOOD PASHA AI</div>
+        <div class="messages" id="messages">
+          <div class="message bot">
+            Welcome! Ask me anything, write code, or open the settings to connect an API key.
+          </div>
+        </div>
+        <form class="composer" id="chat-form">
+          <button type="button" class="mic-button" id="mic-button" aria-label="Voice input">◉</button>
+          <input id="chat-input" type="text" autocomplete="off" placeholder="Type a command or message…" aria-label="Message">
+          <button type="submit" class="send-button" aria-label="Send">➤</button>
+        </form>
+      </div>
+    </section>
+
+    <dialog id="tool-dialog">
+      <button class="dialog-close" id="dialog-close" aria-label="Close">×</button>
+      <p class="dialog-kicker" id="dialog-kicker">SYSTEM MODULE</p>
+      <h2 id="dialog-title">Module</h2>
+      <div id="dialog-content"></div>
+    </dialog>
+
+    <button class="install-button" id="install-button" hidden>INSTALL APP</button>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
