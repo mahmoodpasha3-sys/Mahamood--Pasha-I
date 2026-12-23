@@ -1,5 +1,19 @@
-# Mahamood--Pasha-I
-MahamoodPasha Ai-Tooles
+# Mahmood Pasha AI
+
+## Android app
+
+The Android app is a personal chat assistant with a small local response mode
+and optional OpenAI-powered chat. Build a debug APK with Java 17+, Android SDK
+platform 35, and Gradle 8.9:
+
+```sh
+gradle assembleDebug
+```
+
+The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Tap **API
+key** in the app to enable OpenAI responses. The key is kept in memory only for
+the current app session; it is not saved to disk. Without a key, local mode
+continues to work.
 
 ## Personal AI Assistant (TypeScript)
 
@@ -17,3 +31,6 @@ node --experimental-strip-types assistant.ts
 
 Use `/clear` to reset the in-memory conversation or `/exit` to quit. The
 assistant keeps only the most recent 20 messages in memory.
+
+The repository also contains `MahamoodPasha Ai tooles`, a standalone HTML
+directory of external AI tools.
